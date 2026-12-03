@@ -105,3 +105,14 @@ This project is developed for educational and academic purposes. Stock market pr
 
 MCA Project  
 Roorkee Institute of Technology
+
+## Project Screenshots
+
+### Dashboard Overview
+![Dashboard](screenshots/dashboard-overview.png)
+
+### Historical Stock Price
+![Historical Stock Price](screenshots/historical-stock-price.png)
+
+### Prediction Performance
+![Prediction Performance](screenshots/prediction-performance.png)
